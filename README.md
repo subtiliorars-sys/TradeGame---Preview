@@ -57,6 +57,11 @@ complete in design. The web-based simulator is functional and ready for testing.
 See [`docs/CONCEPT_SUMMARY.md`](docs/CONCEPT_SUMMARY.md) for the public concept
 overview.
 
+## Fleet
+
+- **HQ:** https://github.com/subtiliorars-sys/TradeGame
+- **Connectome:** https://github.com/subtiliorars-sys/neural-network/tree/main/connectome
+
 ## License
 
 Proprietary — see [LICENSE](LICENSE).
